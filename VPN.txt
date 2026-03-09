@@ -1,0 +1,7 @@
+#profile-title: АРЕФ ВПН
+#profile-desc:ареф леф
+#profile-description:ареф леф
+vless://cb185c82-eca9-40f9-a130-a9f2f7e84940@51.250.64.147:8448?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=qq&sni=rutube.ru&pbk=Ox4BT0R5103EpplP2y6TIVv0VC-xBR2-YT6EJ4YmkUw&spx=%2F#АРЕФ ВПН Россия
+vless://fc99bbb5-8b45-4ee1-92b6-6bd535590ad3@84.201.169.210:8443?security=reality&encryption=none&pbk=4a3XgXZ8j0ojiPgvw-FXQK5yQcb8cmboQiwaXkDVEi4&headerType=none&fp=randomized&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=467d419adb1543f2#ОРЕФ ЛЕФ ВПН
+vless://0509acee-63e3-4364-95cc-21c601f059be@kz-general.vps-m.ru:443?security=reality&encryption=none&pbk=6r6uq4tZym5wRhJ5uti-h-UvN6uatQodMcG8rBU79Q4&headerType=none&fp=chrome&allowinsecure=0&type=tcp&flow=xtls-rprx-vision&sni=booking.com#LTE | АРЕФ ВПН (ВИП КАЗАХ)
+vless://c67f81df-34e8-4cb3-ab43-599585775fa9@kz.subv.ru:443?security=reality&encryption=none&pbk=TvWJyoXLia5sOkNEQFXyOBquJJZ3MR06vi_9y9LT5Rw&headerType=none&fp=qq&spx=%2F&allowinsecure=0&type=tcp&flow=xtls-rprx-vision&sni=kz.subv.ru&sid=13c84f9d95d681d4#(казах) ОРЕФ ЛЕФ ВЭПЭН
